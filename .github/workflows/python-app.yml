@@ -10,20 +10,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # Step 1: Checkout repository
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      # Step 2: Set up Python
       - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
-      # Step 3: Check Python version
       - name: Check Python Version
         run: python --version
 
-      # Step 4: Run Python script
       - name: Run Python Script
         run: python src/main.py
