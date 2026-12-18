@@ -30,9 +30,10 @@ jobs:
         run: |
           echo "This is secrete timer"
           if [ -n "$STRING" ]; then
-            echo "SECRETE_TIMER is configured"
+            echo "PUBLIC_TIMER is configured"
+            echo "& Its value is $STRING"
           else
-            echo "SECRETE_TIMER is missing"
+            echo "PUBLIC_TIMER is missing"
           fi
         
 
