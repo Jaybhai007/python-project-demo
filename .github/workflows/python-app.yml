@@ -29,5 +29,10 @@ jobs:
           STRING: ${{secrets.SECRETE_TIMER}}
         run: |
           echo "This is secrete timer"
+          if [ -n "$STRING" ]; then
+            echo "SECRETE_TIMER is configured"
+          else
+            echo "SECRETE_TIMER is missing"
+          fi
         
 
