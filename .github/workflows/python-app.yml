@@ -26,7 +26,7 @@ jobs:
         
       - name: secrete timestamp
         env:
-          STRING: ${{secrets.SECRETE_TIMER}}
+          STRING: ${{vars.PUBLIC_TIMER}}
         run: |
           echo "This is secrete timer"
           if [ -n "$STRING" ]; then
