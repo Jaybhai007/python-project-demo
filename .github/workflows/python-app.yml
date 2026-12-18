@@ -23,3 +23,11 @@ jobs:
 
       - name: Run Python Script
         run: echo "2" | python src/main.py
+        
+      - name: secrete timestamp
+        env:
+          STRING: ${{secrets.SECRETE_TIMER}}
+        run: |
+          echo "This is secrete timer"
+        
+
